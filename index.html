@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>For Bhawana ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', Tahoma, sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color:white;
+  text-align:center;
+  overflow-x:hidden;
+  min-height:100vh;
+}
+
+/* Floating Hearts */
+.heart{
+  position:fixed;
+  bottom:-20px;
+  font-size:20px;
+  animation:floatUp 6s linear infinite;
+  opacity:0.8;
+}
+
+@keyframes floatUp{
+  0%{transform:translateY(0);opacity:1;}
+  100%{transform:translateY(-100vh);opacity:0;}
+}
+
+/* FIRST PAGE */
+#firstPage{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.hero-img{
+  width:300px;
+  max-width:85%;
+  border-radius:25px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.4);
+}
+
+h2{
+  margin-top:30px;
+  font-size:2rem;
+  animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{text-shadow:0 0 10px white;}
+  to{text-shadow:0 0 25px #ff4d6d;}
+}
+
+.buttons{
+  margin-top:40px;
+  display:flex;
+  gap:20px;
+}
+
+button{
+  padding:15px 35px;
+  font-size:18px;
+  border:none;
+  border-radius:50px;
+  cursor:pointer;
+  font-weight:bold;
+  box-shadow:0 4px 15px rgba(0,0,0,0.2);
+  transition:0.3s;
+  touch-action: manipulation;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+#yesBtn{
+  background:#ff4d6d;
+  color:white;
+}
+
+#noBtn{
+  background:white;
+  color:#ff4d6d;
+}
+
+/* STICKER */
+#overlay{
+  display:none;
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.3);
+  top:0;
+  left:0;
+  z-index:999;
+}
+
+#stickerBox{
+  display:none;
+  position:fixed;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  background:white;
+  padding:20px;
+  border-radius:20px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.5);
+  width:280px;
+  z-index:1000;
+}
+
+#stickerBox img{
+  width:100%;
+  border-radius:15px;
+  margin-bottom:10px;
+}
+
+#stickerText{
+  color:#ff4d6d;
+  font-weight:bold;
+}
+
+/* LOVE PAGE */
+#lovePage{
+  display:none;
+  min-height:100vh;
+  padding:40px 20px;
+}
+
+.love-img{
+  width:320px;
+  max-width:90%;
+  border-radius:25px;
+  margin-bottom:30px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.4);
+}
+
+.letter{
+  max-width:650px;
+  margin:auto;
+  line-height:1.8;
+  font-size:1.1rem;
+  background:rgba(255,255,255,0.2);
+  padding:30px;
+  border-radius:20px;
+  text-align:left;
+  backdrop-filter:blur(10px);
+}
+
+.signature{
+  text-align:right;
+  margin-top:30px;
+  font-style:italic;
+}
+
+/* MOBILE OPTIMIZATION */
+@media (max-width:480px){
+  h2{font-size:1.6rem;}
+  .buttons{flex-direction:column;width:100%;}
+  button{width:100%;max-width:280px;margin:auto;}
+  .letter{font-size:1rem;padding:20px;}
+  #stickerBox{width:90%;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="firstPage">
+  <img src="bhawana5.jpeg" class="hero-img" loading="lazy">
+  <h2>Will You Be My Valentine?</h2>
+
+  <div class="buttons">
+    <button id="yesBtn">YES 💕</button>
+    <button id="noBtn">NO 😢</button>
+  </div>
+</div>
+
+<div id="overlay"></div>
+
+<div id="stickerBox">
+  <img id="stickerImg" src="">
+  <div id="stickerText"></div>
+</div>
+
+<div id="lovePage">
+  <h2>Hehe knew it 😭❤️</h2>
+  <img src="bhawana4.jpeg" class="love-img" loading="lazy">
+  <div class="letter">
+    <p><strong>Bhawana</strong></p>
+    <p>you know its our 4th valentine that we are celebrating. yes ik i never make you feel special by giving you gifts this that and honestly i am or i was not able to do it cuz i am not earning hope you understand this things. beside that i will always try my best to make you happy with my efforts and here is one</p><br>
+    <p>hope you know that this shy introvert ugly boy i lovesyousomuch more then anyone else in this world. i can't say aru kasailey talai maya garxa ki gardena vanera but i can say that ki ma jati kasailey garna sakdena not even your parents sound disrespectful but i am not disrecpecting them its just that no one can love you more then me</p><br>
+<p>yo 4 barsa kati xito gayo hai tha pani xoina kati xito samaya bitdai xa vanera lagxa hejo vakhar ta talai vateko jaha malai lajh lagteyo afno face herounani insecure hunteya talsi aru kasaiko photo harara ma hu vandai teyo din dekhi aja ko din samma ma ra ta mah dharai kura chance vako xa kei ramro hola ani kei naramro</p><br>
+<p>um yo 4 barsa ma jati maya paya teti hurt ni vaya jati maya deya teti hurt ni gare hola but yti thaxaki kunai pal ni sochna sakina ki ta dekhi tada jum vanera yr i am totally addicted to you hope bujxes yo kura ja jati vayani sakdina talai xodna mero lagi ta k hos vanera ma bujounani sakdena kinai amulya xes ta mero lagi</p><br>
+<p>hope after this i am not see what i have saw and you always try to donot do the thing you do with knowingly or unknowingly idk  hope after this our life will become goods with only ups no down. hope our love will increase rather then decrease</p><br>
+<p>more thing to say but not lets make it long at end happy valentine day babee hopee you will love this and i lovee soo muchhh beyond your imagination. i promise you to i will marry you for sure no matter what if not then no other woman will come in my life.</p><br>
+<p>This is small effort from only yours boy 😭❤️</p>
+    <div class="signature">
+      Forever yours,<br>Bishal budhathoki
+    </div>
+  </div>
+</div>
+
+<script>
+/* Floating hearts */
+function createHeart(){
+  const heart=document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML="❤️";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.fontSize=(Math.random()*20+15)+"px";
+  heart.style.animationDuration=(Math.random()*3+3)+"s";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),6000);
+}
+setInterval(createHeart,1200);
+
+/* Elements */
+const yesBtn=document.getElementById("yesBtn");
+const noBtn=document.getElementById("noBtn");
+const overlay=document.getElementById("overlay");
+const stickerBox=document.getElementById("stickerBox");
+const stickerImg=document.getElementById("stickerImg");
+const stickerText=document.getElementById("stickerText");
+
+/* YES */
+yesBtn.addEventListener("click",()=>{
+  document.getElementById("firstPage").style.display="none";
+  document.getElementById("lovePage").style.display="block";
+});
+
+/* NO ESCAPE */
+let escapeCount=0;
+const maxEscape=5;
+
+const noMessages=[
+  "Are you sure? 🥺",
+  "Think again 😏",
+  "Really sure? 😭",
+  "Last chance 👀",
+  "Okay fine 😔"
+];
+
+function moveButton(){
+  const padding=10;
+  const maxX=window.innerWidth-noBtn.offsetWidth-padding;
+  const maxY=window.innerHeight-noBtn.offsetHeight-padding-60;
+
+  noBtn.style.position="fixed";
+  noBtn.style.left=Math.random()*maxX+"px";
+  noBtn.style.top=Math.random()*maxY+"px";
+
+  if(navigator.vibrate) navigator.vibrate(30);
+}
+
+noBtn.addEventListener("mouseover",()=>{
+  if(escapeCount<maxEscape){
+    moveButton();
+    noBtn.innerText=noMessages[escapeCount];
+    escapeCount++;
+  }
+});
+
+noBtn.addEventListener("touchstart",(e)=>{
+  if(escapeCount<maxEscape){
+    e.preventDefault();
+    moveButton();
+    noBtn.innerText=noMessages[escapeCount];
+    escapeCount++;
+  }
+});
+
+/* Stickers */
+const normalStickers=[
+  "https://media.giphy.com/media/OPU6wUKARA8AU/giphy.gif",
+  "https://media.giphy.com/media/7SF5scGB2AFrO/giphy.gif"
+];
+
+const finalSadStickers=[
+  "https://media.giphy.com/media/l378giAZgxPw3eO52/giphy.gif",
+  "https://media.giphy.com/media/3o6Zt481isNVuQI1l6/giphy.gif"
+];
+
+const finalMessages=[
+  "You really chose NO? 💔🥺",
+  "That hurts more than you know 😭",
+  "Still hoping you'll say YES 😔❤️",
+  "My heart is crying now 💔😭",
+  "Okay… I still love you ❤️"
+];
+
+let finalIndex=0;
+
+noBtn.addEventListener("click",()=>{
+  overlay.style.display="block";
+  stickerBox.style.display="block";
+
+  if(escapeCount>=maxEscape){
+    stickerImg.src=finalSadStickers[Math.floor(Math.random()*finalSadStickers.length)];
+    stickerText.innerText=finalMessages[finalIndex];
+    finalIndex=(finalIndex+1)%finalMessages.length;
+  }else{
+    stickerImg.src=normalStickers[Math.floor(Math.random()*normalStickers.length)];
+    stickerText.innerText="Please don't say no 😭❤️";
+  }
+
+  setTimeout(()=>{
+    stickerBox.style.display="none";
+    overlay.style.display="none";
+  },4000);
+});
+
+overlay.addEventListener("click",()=>{
+  stickerBox.style.display="none";
+  overlay.style.display="none";
+});
+</script>
+
+</body>
+</html>
